@@ -1,6 +1,6 @@
 # OCMG — Outcome-Calibrated Memory Governance
 
-Code for the MSc dissertation *Outcome-Calibrated Memory Governance: A Learned Utility Approach to
+ *Outcome-Calibrated Memory Governance: A Learned Utility Approach to
 Improving Long-Term Memory Capability in Large Language Model Agents* (Liverpool John Moores
 University).
 
